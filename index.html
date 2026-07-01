@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Megamania Remake - Um jogo arcade clássico de tiro espacial estilo 8-bit com hambúrgueres, biscoitos e ferros de passar roupa voadores!" />
+  <meta name="theme-color" content="#000000" />
+  <title>Megamania Remake - Arcade 8-bit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="gameCanvas" width="360" height="560"></canvas>
+
+    <!-- Controles Virtuais para Mobile -->
+    <div id="mobile-controls">
+      <div id="controls-left">
+        <button class="ctrl-btn" id="btn-left" aria-label="Mover para esquerda">◄</button>
+        <button class="ctrl-btn" id="btn-right" aria-label="Mover para direita">►</button>
+      </div>
+      <div id="controls-center">
+        <button class="ctrl-btn ctrl-pause" id="btn-pause" aria-label="Pausar">⏸</button>
+      </div>
+      <div id="controls-right">
+        <button class="ctrl-btn ctrl-fire" id="btn-fire" aria-label="Disparar">🔥</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
